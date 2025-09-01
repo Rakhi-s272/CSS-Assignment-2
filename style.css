@@ -1,0 +1,162 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    
+    }
+
+body {
+      font-family: "Georgia", serif;
+      background: url("bcg.jpeg") no-repeat center center fixed;
+      background-size: cover; 
+      border: 8px solid greenyellow;
+    }
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 80px;
+    }
+.box1, .box2, .box3{
+    width: 400px;
+    color: white;
+    margin: 30px;
+    padding: 20px;
+    height: 180px;
+    background-color: rgb(0, 0, 0);
+    border: 7px solid rgb(255, 0, 0);
+    border-radius: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 32px;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    align-items: self-end;
+}
+.box2{
+    width: 530px;
+    height: 100px;
+    font-size: 30px;
+    padding-top: 50px;
+    margin: 50px 500px;
+    position: absolute;
+ 
+}
+.box3{
+   font-size: 25px;
+   line-height: 45px;
+   align-items: self-end;
+}
+.form-box {
+      width: 485px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 7px dashed red;
+      background: rgba(0, 0, 0, 0.6);
+      color: white;
+      text-align: center;
+      border-radius: 10px;
+    }
+    .form-box h1 {
+      color: red;
+      margin-bottom: 15px;
+      text-transform: uppercase ;
+      font-weight: bold;
+      font-size: 28px;
+    }
+
+     .form-box  hr {
+        width: 470px;
+        margin-left: -20px;
+     }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: red;
+    }
+
+    input[type="checkbox"] {
+      margin: 3px 5px;
+    }
+    .blue-text {
+      color: blue;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .s {
+        color: rgba(254, 13, 13, 0.974);
+        font-size: 25px;
+    }
+    .r {
+        color: rgba(254, 13, 13, 0.974);
+        font-size: 25px;
+    }
+
+.Circle-offer{    
+    width: 510px;
+    margin-top: -700px;  
+    height: 500px;
+    background-color: rgb(47, 174, 190);
+    border: 7px solid rgb(130, 134, 134);
+    border-radius: 50%;
+    padding: 150px 0;   
+}
+.Circle-offer  p{
+    text-decoration: underline;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    font-size: 25px;    
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px 0;
+}
+.abc {
+    width: 530px;
+    height: 100px;
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    padding-top: 30px;
+    margin: 200px 550px 7px ;
+    background-color: rgb(0, 0, 0);
+    border: 5px solid rgb(255, 0, 0);
+    border-radius: 50px;
+    font-size: 30px;
+}
+.cart {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
+.boxA, .boxB, .boxC, .boxD, .boxE, .boxF {
+    width: 350px;
+    height: auto;
+    background-color: rgb(0, 247, 255);
+    border: 2px solid green;
+    border-radius: 30px;
+    margin: 30px;
+}
+
+.boxA h2, .boxB h2, .boxC h2, .boxD h2, .boxE h2, .boxF h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(2, 0, 134);
+    padding: 20px;
+    
+}
+.boxA ul, .boxB ul, .boxC ul, .boxD ul, .boxE ul, .boxF ul {
+    font-size: 18px;
+    color: rgb(11, 8, 158);
+    width: 100%;
+    margin: 10px 50px;
+   padding-left: 60px;
+}
+
+    
+   
